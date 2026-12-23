@@ -10,12 +10,14 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="pricing.css">
+  <link rel="stylesheet" href="enquiry.css">
 </head>
 <body>
   <header class="header wrap">
     <a class="brand" href="#home" aria-label="Sulien Web home"><span class="mark">S<span>✳</span></span> sulien<span class="brand-light">web</span></a>
     <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#about">About</a></nav>
-    <a class="button dark" href="mailto:hqsulien@gmail.com?subject=Website%20project%20enquiry">Start a project <span>↗</span></a>
+    <details class="mobile-nav"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#about">About</a><a href="#enquiry">Enquiry</a></nav></details>
+    <a class="button dark" href="#enquiry">Start a project <span>↗</span></a>
   </header>
   <main id="home">
     <section class="hero wrap">
@@ -23,7 +25,7 @@
         <p class="eyebrow"><span class="dot"></span> Independent web studio · Nigeria</p>
         <h1>Websites with<br> <em>presence.</em></h1>
         <p class="lead">We design and build distinctive websites for businesses ready to make a lasting impression online.</p>
-        <div class="actions"><a class="button accent" href="mailto:hqsulien@gmail.com?subject=Website%20project%20enquiry">Discuss your project <span>↗</span></a><a class="text-link" href="#pricing">View pricing ↓</a></div>
+        <div class="actions"><a class="button accent" href="#enquiry">Discuss your project <span>↗</span></a><a class="text-link" href="#pricing">View pricing ↓</a></div>
       </div>
       <div class="hero-art" aria-label="An abstract illustration of the Sulien Web design studio" role="img">
         <div class="art-grid"></div><div class="art-label">SULIEN WEB / STUDIO NO. 01</div>
@@ -57,7 +59,17 @@
       <div class="steps"><article><span>01</span><h3>Discovery</h3><p>We discuss your goals, audience, content and timeline.</p></article><article><span>02</span><h3>Design & build</h3><p>We agree on the direction and build the responsive site.</p></article><article><span>03</span><h3>Review & launch</h3><p>We review the details together and prepare your site for launch.</p></article></div>
     </div></section>
     <section id="about" class="section wrap about"><div><p class="eyebrow">04 / About</p><h2>Meet Sulien Web</h2></div><p>We are an independent web studio focused on thoughtful design, clear communication and websites that work well across devices. This site is an example of our approach.</p></section>
-    <section class="contact wrap"><div><p class="eyebrow">Let’s work together</p><h2>Have a project in mind?</h2><p>Tell us about your business and what you need from your website.</p></div><a class="button accent" href="mailto:hqsulien@gmail.com?subject=Website%20project%20enquiry">Email Sulien Web <span>↗</span></a></section>
+    <section id="enquiry" class="section wrap enquiry">
+      <div><p class="eyebrow">Let’s work together</p><h2>Have a project in mind?</h2><p class="intro">Tell us about your business and what you need from your website.</p><p class="intro">You can also email <a class="text-link" href="mailto:hqsulien@gmail.com">hqsulien@gmail.com</a>.</p></div>
+      <form id="enquiry-form" action="mailto:hqsulien@gmail.com" method="post" enctype="text/plain">
+        <div class="form-row"><label>Your name<input name="name" autocomplete="name" required maxlength="100"></label><label>Business name<input name="business" autocomplete="organization" required maxlength="150"></label></div>
+        <label>Email address<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+        <label>Service needed<select name="service" required><option value="">Choose a service</option><option>Landing page</option><option>Business website</option><option>Website care</option><option>Something else</option></select></label>
+        <label>Project details<textarea name="details" rows="5" required maxlength="2000" placeholder="Tell us about your goals and timeline"></textarea></label>
+        <button class="button accent" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+        <p class="form-help" id="form-help" aria-live="polite">This opens your email app with your enquiry. Please send the message from your email app.</p>
+      </form>
+    </section>
   </main>
   <footer class="wrap footer"><span class="brand">sulien<span class="brand-light">web</span></span><span>© <span id="year">2026</span> Sulien Web</span><a href="#home">Back to top ↑</a></footer>
   <script src="script.js"></script>
